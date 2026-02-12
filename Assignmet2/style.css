@@ -1,0 +1,23 @@
+body {
+    background-color: black;  
+    color: white;             
+    text-align: center;        
+    font-family: Arial;       
+}
+
+.container {
+    margin-top: 50px;
+}
+
+img {
+    width: 300px;          
+    border: 5px solid white;   
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
